@@ -1,0 +1,241 @@
+/* CSS RESET */
+* {
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    background-color: bisque;
+}
+
+#logo img {
+    width: 180px;
+}
+
+/* CSS VARIABLES */
+:root {
+    --navbar-height: 59px;
+}
+
+/* Nvaigation bar  */
+#navbar {
+    display: flex;
+    align-items: center;
+    position: sticky;
+}
+
+#navbar {
+    position: absolute;
+    font-family: "Oswald", sans-serif;
+    position: sticky;
+}
+
+#navbar::before {
+    content: "";
+    background-color: black;
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.01;
+    top: 0px;
+    left: 0px;
+
+
+}
+
+/* navigation bar : logo and image */
+#logo {
+    margin: 20px 22px;
+}
+
+#logo img {
+    height: 90px;
+    margin: 20px 11px;
+}
+
+/* Navigation bar ; listing style */
+#navbar ul {
+    display: flex;
+}
+
+#navbar ul li {
+    /* color: white; */
+    list-style: none;
+    font-size: 1.3rem;
+}
+
+
+#navbar ul li a {
+    padding: 10px 15px;
+    text-decoration: none;
+    border-radius: 10px;
+    display: block;
+    color: white;
+}
+
+#navbar ul li a:hover {
+    background-color: white;
+    color: black;
+}
+
+/* Home section */
+#home {
+    display: flex;
+    flex-direction: column;
+    padding: 5px 320px;
+    height: 500px;
+    justify-content: center;
+    align-items: center;
+    font-family: "Oswald", sans-serif;
+}
+
+#home::before {
+    content: "";
+    background: url('../bg.jpg');
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    z-index: -1;
+    opacity: 0.9;
+    top: 0px;
+    left: 0px;
+}
+
+/* SERVICES SECTION */
+#services {
+    margin: 40px;
+    display: flex;
+}
+
+#services .center {
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+}
+
+#services .box {
+    border: 3px solid red;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 30px;
+    background-color: rgb(209, 174, 241);
+    font-family: "Oswald", sans-serif;
+     transition: all 1s ease-in-out .2s;
+     flex-direction: row;
+}
+#services .box:hover{
+    background-color: rgb(223, 184, 10);
+        font-size: 15px;
+        border: 5px solid peru;
+        border-radius: 10px;
+    }
+
+
+#services .box img {
+    height: 170px;
+    display: block;
+    margin: auto;
+}
+
+#services .box p {
+    font-family: "Oswald", sans-serif;
+}
+
+/* CLIENTS SECTION */
+#clients {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+
+#client-section img {
+    height: 150px;
+
+}
+
+#clients img {
+    height: 170px;
+}
+
+#clients {
+    background-color: rgb(177, 236, 236);
+}
+
+/* CONTACT SECTION */
+#contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* padding-bottom: 40px; */
+    flex-direction: row;
+}
+
+#contact-box form {
+    width: 70%;
+}
+
+#contact-box label {
+    font-size: 1.5rem;
+    font-family: "Oswald", sans-serif;
+}
+
+#contact::before img {
+    height: 170px;
+}
+
+#contact-box input,
+#contact-box textarea {
+    width: 100%;
+    padding: 0.2rem;
+    border-radius: 10px;
+    font-size: 1.5rem;
+}
+
+/* FOOTER STYLING */
+footer {
+    font-size: 30px;
+    padding: 8px 30px;
+    color: azure;
+    background-color: black;
+}
+
+/* UTILITY CLASSES */
+#home h1 {
+    color: white;
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+}
+
+#home p {
+    color: white;
+    text-align: center;
+    font-size: 1.3rem;
+    font-family: "Oswald", sans-serif;
+}
+
+.h-primary {
+    font-size: 2.3rem;
+    padding: 15px;
+    font-family: "Oswald", sans-serif;
+}
+
+.h-secondary {
+    font-size: 1.3rem;
+    padding: 15px;
+    text-align: center;
+    font-family: "Oswald", sans-serif;
+}
+
+.center {
+    text-align: center;
+}
+
+
+.btn {
+    padding: 8px 25px;
+    margin: 20px;
+    border-radius: 16px;
+    border: 10px;
+    background-color: rgb(240, 165, 112);
+    color: white;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
